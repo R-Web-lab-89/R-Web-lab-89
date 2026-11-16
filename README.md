@@ -10,7 +10,7 @@ Available for collaborations and cool projects! Connect and collaborate, and let
 - 🔭 I’m a MERN Stack Developer
 - 🌱 I’m currently learning Next JS,Phython
 - 💬 Ask me about React, Node.js, MongoDB, and TypeScript
-- 📫 How to reach me: muhammadathar9091@gmail.com
+-
 
 ## 🛠 Tech Stack
 - 💻 Languages: JavaScript, TypeScript, C++, 

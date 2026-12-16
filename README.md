@@ -1,16 +1,22 @@
-Hello, I'm Athar – an AI Engineer and Full-Stack Developer passionate about building AI-powered applications and scalable web solutions.
+# Hello, I'm Athar 👋
+
+AI Engineer and Full-Stack Developer passionate about building AI-powered applications, intelligent systems, and scalable web apps.
 
 ## 🚀 About Me
-- 🤖 I'm an AI Engineer
-- 🌱 Working with RAG, Fine-Tuning, Agentic AI, and LLMs
+- 🤖 AI Engineer & Full-Stack Developer
+- 🧠 Working with LLMs, RAG, Fine-Tuning, Agentic AI, and Multimodal AI
 - 💬 Ask me about AI, Python, React, Node.js, and TypeScript
-- 🔭 Building intelligent and scalable applications
-- 🤝 Open to collaborations and exciting projects
+- 🔭 Building intelligent applications and real-world solutions
+- 🤝 Open to collaborations and open-source projects
 
 ## 🛠 Tech Stack
-- 🧠 **AI:** RAG, Fine-Tuning, Agentic AI, LangChain, LLMs
+
+- 🧠 **AI & ML:** LLMs, NLP, RAG, Fine-Tuning, Agentic AI, Multimodal AI
+- 🔗 **AI/ML Frameworks & Libraries:** LangChain, LlamaIndex, Hugging Face Transformers, PyTorch
+- 🤖 **AI Agents:** OpenAI Agents SDK
+- 🔍 **Vector Search:** FAISS, Embeddings
 - 💻 **Languages:** Python, JavaScript, TypeScript, C++
-- 🌐 **Frontend:** React.js, Next.js, shadcn/ui
+- 🌐 **Frontend:** React.js, Next.js, Tailwind CSS, shadcn/ui
 - ⚙️ **Backend:** Node.js, Express.js, FastAPI
-- 🛢️ **Database:** MongoDB, PostgreSQL
-- 🔧 **Tools:** Git, GitHub, Docker, VS Code
+- 🛢️ **Databases:** MongoDB, PostgreSQL
+- 🔧 **Tools & DevOps:** Git, GitHub, Docker, VS Code
